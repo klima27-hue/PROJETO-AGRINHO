@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <style>
+        /* Reset de estilos básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho / Hero Section */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: #fff;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            font-weight: 300;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Seção Sobre o Equilíbrio */
+        .intro {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .intro h2 {
+            color: #2c5e3b;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            font-size: 1.1rem;
+            color: #555;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Grid de Pilares / Cards */
+        .grid-pilares {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid #2c5e3b;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #8b5a2b;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        /* Seção de Destaque / Call to Action */
+        .destaque {
+            background-color: #2c5e3b;
+            color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .destaque-texto {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .destaque-texto h2 {
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #8b5a2b;
+            color: #fff;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #a06832;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1e2520;
+            color: #bdc3c7;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            header p { font-size: 1rem; }
+            .destaque { text-align: center; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>O equilíbrio inteligente entre a alta produtividade do campo e a preservação dos nossos recursos naturais.</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="intro">
+            <h2>Alimentar o Mundo Preservando a Terra</h2>
+            <p>O grande desafio do século XXI não é apenas produzir em escala, mas fazer isso em harmonia com o meio ambiente. O agronegócio moderno utiliza a tecnologia para otimizar recursos, proteger biomas e garantir o sustento das próximas gerações.</p>
+        </section>
+
+        <section class="grid-pilares">
+            <div class="card">
+                <h3>Tecnologia no Campo</h3>
+                <p>Uso de drones, sensores e inteligência artificial para aplicar água e insumos agrícolas na quantidade exata, reduzindo o desperdício e evitando a contaminação do solo.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Práticas Regenerativas</h3>
+                <p>Técnicas como o plantio direto, rotação de culturas e a integração lavoura-pecuária-floresta (ILPF) que recuperam o solo e sequestram carbono da atmosfera.</p>
+            </div>
+
+            <div class="card">
+                <h3>Preservação Ativa</h3>
+                <p>O produtor rural como guardião das reservas legais e áreas de preservação permanente (APTs), unindo a eficiência econômica com a manutenção da biodiversidade.</p>
+            </div>
+        </section>
+
+        <section class="destaque">
+            <div class="destaque-texto">
+                <h2>Quer saber mais sobre o Agro Sustentável?</h2>
+                <p>Explore dados, cartilhas e exemplos práticos de como o campo e a ciência caminham juntos no Brasil.</p>
+            </div>
+            <a href="#" class="btn">Ver Práticas Verdes</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Agro Forte, Futuro Sustentável. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
